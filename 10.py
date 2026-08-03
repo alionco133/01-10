@@ -1,0 +1,8 @@
+nome=input("Nome: ")
+idade=input("Idade: ")
+cidade=input("Cidade: ")
+curso=input("Curso: ")
+print(nome)
+print(idade)
+print(cidade)
+print(curso)
